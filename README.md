@@ -1,7 +1,7 @@
 
 # 🐧
 
-has a unique version number
+a unique version number
 
 ---
 ### Contact
