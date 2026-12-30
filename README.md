@@ -4,8 +4,6 @@
   <img alt="sub0xdai" src="./header-dark.svg" width="200">
 </picture>
 
-# 🙊
-
 75eb4e80-b421-4960-9ea6-489796ab4c5e
 
 ---
